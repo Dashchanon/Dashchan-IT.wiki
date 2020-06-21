@@ -1,5 +1,15 @@
 🔧 — Configurable  
 💡 — Extension feature
+#### 2.11.0 *06/21/20*
+
+Application is now on pair with [Dashchan Continued](https://github.com/f77/Dashchan) and will be kept aligned periodically. This introduced many changes, like:
+- A new AMOLED theme
+- A new video player (can be disabled in settings) with gestures for swiping between videos in a thread (left-right) and for closing it (swipe up)
+- Quick search for replies to own posts
+- Bigger send button and hidden captcha when not necessary
+- Updated internal browser (Chrome Custom Tabs)
+- Various bugfixes
+
 #### 2.10.5 *06/13/20*
 
 >
