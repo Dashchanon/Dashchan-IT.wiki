@@ -1,5 +1,16 @@
 🔧 — Configurabile  
 💡 — Caratteristica estensione
+#### 2.11.0 *06/21/20*
+
+L'applicazione è ora in pari con [Dashchan Continued](https://github.com/f77/Dashchan) e verrà allineata periodicamente. Questo ha introdotto una serie di novità, tra le quali:
+>
+- Un nuovo tema AMOLED
+- Un nuovo player video (disattivabile dalle impostazioni) con gesture per scorrere tra i video del thread (destra-sinistra) e per chiuderlo (verso l'alto)
+- Ricerca rapida delle risposte ai propri post
+- Tasto invio più grande e captcha non visibile se non necessario
+- Browser interno aggiornato (Chrome Custom Tabs)
+- Vari bugfix
+
 #### 2.10.5 *06/13/20*
 
 >
