@@ -4,9 +4,14 @@
 
 >
 - Added embed field support
-- 💡 Enabled embed field in diochan extension
 - Changed icons and tooltips for fast search
 - Updated italian translations
+
+💡 Diochan extension:
+- Enabled embed field
+- Fixed webp thumbnails not showing
+- Fixed board categories
+- Added new boards (/p/ and /sug/)
 
 #### 2.11.0 *06/21/20*
 
