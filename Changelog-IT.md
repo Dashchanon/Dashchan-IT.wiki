@@ -4,9 +4,14 @@
 
 >
 - Aggiunto supporto al campo embed
-- 💡 Abilitato campo embed per l'estensione diochan 
 - Cambiate icone e tooltip della ricerca rapida
 - Aggiornate le traduzioni
+
+💡 Estensione diochan:
+- Abilitato campo embed
+- Sistemate le anteprime in webp che non venivano visualizzate
+- Sistemate le categorie delle board
+- Aggiunte nuove board (/p/ e /sug/)
 
 #### 2.11.0 *06/21/20*
 
