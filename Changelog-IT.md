@@ -1,5 +1,13 @@
 🔧 — Configurabile  
 💡 — Caratteristica estensione
+#### 2.12.0 *06/28/20*
+
+>
+- Aggiunto supporto al campo embed
+- 💡 Abilitato campo embed per l'estensione diochan 
+- Cambiate icone e tooltip della ricerca rapida
+- Aggiornate le traduzioni
+
 #### 2.11.0 *06/21/20*
 
 L'applicazione è ora in pari con [Dashchan Continued](https://github.com/f77/Dashchan) e verrà allineata periodicamente. Questo ha introdotto una serie di novità, tra le quali:
