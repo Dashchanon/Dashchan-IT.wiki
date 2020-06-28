@@ -1,5 +1,13 @@
 🔧 — Configurable  
 💡 — Extension feature
+#### 2.12.0 *06/28/20*
+
+>
+- Added embed field support
+- 💡 Enabled embed field in diochan extension
+- Changed icons and tooltips for fast search
+- Updated italian translations
+
 #### 2.11.0 *06/21/20*
 
 Application is now on pair with [Dashchan Continued](https://github.com/f77/Dashchan) and will be kept aligned periodically. This introduced many changes, like:
