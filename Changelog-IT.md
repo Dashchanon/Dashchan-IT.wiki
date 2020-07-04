@@ -1,5 +1,10 @@
 🔧 — Configurabile  
 💡 — Caratteristica estensione
+#### 2.13.0 *07/04/20*
+
+>
+- 🔧 Aggiunta visualizzazione nel post del titolo e del canale per gli embed di YouTube, Vimeo e SoundCloud
+
 #### 2.12.0 *06/28/20*
 
 >
