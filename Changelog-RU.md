@@ -1,5 +1,10 @@
 🔧 — Настраиваемое  
 💡 — Возможность расширения
+#### 2.13.0 *07/04/20*
+
+>
+- 🔧 Added embed title and channel inside posts for YouTube, Vimeo and SoundCloud
+
 #### 2.12.0 *06/28/20*
 
 >
